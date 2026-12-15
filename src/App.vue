@@ -13,6 +13,8 @@ function seDeconnecter() {
 </script>
 
 <template>
+  <div>
+
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
       <RouterLink class="navbar-brand fw-bold" to="/">
@@ -76,4 +78,5 @@ function seDeconnecter() {
   </nav>
 
   <RouterView />
+    <div/>
 </template>
