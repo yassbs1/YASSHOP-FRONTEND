@@ -4,10 +4,10 @@
 
 **Équipe de réalisation :**
 
-Yasser Boussalem .
-Benmechta Mohamed .
-Ladjouze Zaki .
-Abdelmalek Haithem .
+- Yasser Boussalem
+- Benmechta Mohamed
+- Ladjouze Zaki
+- Abdelmalek Haithem
 
 **Dépôt GitHub :** https://github.com/yassbs1/YASSHOP-FRONTEND  
 **Backend associé :** https://github.com/yassbs1/YASSHOP
